@@ -31,6 +31,7 @@ use function str_starts_with;
 use function strlen;
 use function strstr;
 use function substr;
+use function trim;
 use function usort;
 
 final readonly class Parser
