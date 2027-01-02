@@ -2,6 +2,12 @@
 
 All notable changes are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## [6.0.0] - 2027-02-05
+
+### Removed
+
+* This component is no longer supported on PHP 8.4
+
 ## [5.0.1] - 2026-08-01
 
 ### Fixed
@@ -76,6 +82,7 @@ All notable changes are documented in this file using the [Keep a CHANGELOG](htt
 
 * Initial release
 
+[6.0.0]: https://github.com/sebastianbergmann/cli-parser/compare/5.0...main
 [5.0.1]: https://github.com/sebastianbergmann/cli-parser/compare/5.0.0...5.0.1
 [5.0.0]: https://github.com/sebastianbergmann/cli-parser/compare/4.2...5.0.0
 [4.2.1]: https://github.com/sebastianbergmann/cli-parser/compare/4.2.0...4.2.1
